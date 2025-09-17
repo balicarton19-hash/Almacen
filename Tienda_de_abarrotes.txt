@@ -1,0 +1,9 @@
+Bienvenido a mi tienda de abarrotes
+
+Lista de elementos
+1. Refrescos
+2. Huevo
+3. Azucar
+4. Jamon
+5. Pan
+6. Queso
